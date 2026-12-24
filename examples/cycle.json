@@ -1,0 +1,8 @@
+{
+  "tasks": [
+    {"id": "compile", "needs": ["test"]},
+    {"id": "test", "needs": ["compile"]},
+    {"id": "publish", "needs": ["test"]},
+    {"id": "docs"}
+  ]
+}

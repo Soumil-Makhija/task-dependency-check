@@ -1,0 +1,9 @@
+{
+  "tasks": [
+    {"id": "package", "needs": ["test"]},
+    {"id": "test", "needs": ["build"]},
+    {"id": "build", "needs": ["fetch", "lint"]},
+    {"id": "lint"},
+    {"id": "fetch"}
+  ]
+}

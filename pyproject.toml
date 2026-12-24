@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "task-dependency-check"
+version = "0.1.0"
+description = "Offline task dependency validation, cycle detection and parallel stage planning"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Soumil Makhija"}]
+dependencies = []
+
+[project.scripts]
+task-dependency-check = "task_dependency_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
